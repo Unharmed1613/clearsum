@@ -76,8 +76,8 @@ fun Keypad(
             KeyCell("=", Look.ACTION, R.string.key_equals, onEquals),
         ),
     )
-    // The page color shows through the gaps as thin lines.
-    Column(modifier.background(colors.page), verticalArrangement = Arrangement.spacedBy(1.dp)) {
+    // The line color shows through the gaps.
+    Column(modifier.background(colors.line), verticalArrangement = Arrangement.spacedBy(1.dp)) {
         Row(Modifier.weight(VAT_ROW).fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(1.dp)) {
             for (mode in VatMode.entries) {
                 val add = mode == VatMode.ADD
